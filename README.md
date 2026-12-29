@@ -2,13 +2,11 @@
 
 <a href="https://potisy.com/potisysfx/"><img src="logo.png" width="160" alt="Potisysfx"></a>
 
-# Potisysfx
+### Potisysfx
 
 Biblioteca de sons e editor de mixagem para Windows.<br>
 Sound library and mixing editor for Windows.
 
-**[Baixar para Windows · Download for Windows](https://github.com/potisy/potisysfx/releases/latest/download/potisysfx-setup.exe)**
-
-**[Página do programa · Program page](https://potisy.com/potisysfx/)**
+**[Baixar no site oficial · Download from the official website](https://potisy.com/potisysfx/)**
 
 </div>
